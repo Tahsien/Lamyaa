@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software archive."
+title: "Leakage-aware evaluation of the Breast Cancer Wisconsin (Diagnostic) benchmark"
+authors:
+  - family-names: Al-Omairi
+    given-names: Lamyaa
+    affiliation: Melbourne Institute of Technology
+  - family-names: Alrikaby
+    given-names: Zenab
+    affiliation: Melbourne Institute of Technology
+  - family-names: Hussien
+    given-names: Naseer Ali
+    affiliation: Al-Ayen Iraqi University
+license: MIT
+version: 1.0.0

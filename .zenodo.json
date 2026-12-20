@@ -1,0 +1,13 @@
+{
+  "title": "Leakage-aware evaluation of the Breast Cancer Wisconsin (Diagnostic) benchmark: code and results",
+  "upload_type": "software",
+  "description": "Code, fixed seeds, results and figures for the paper 'Leakage-Aware Machine Learning for Breast Cancer Diagnosis: A Reproducible Evaluation of Discrimination, Calibration and Decision Thresholds'. Uses the public UCI Breast Cancer Wisconsin (Diagnostic) dataset (doi:10.24432/C5DW2B).",
+  "creators": [
+    {"name": "Al-Omairi, Lamyaa", "affiliation": "Melbourne Institute of Technology"},
+    {"name": "Alrikaby, Zenab", "affiliation": "Melbourne Institute of Technology"},
+    {"name": "Hussien, Naseer Ali", "affiliation": "Al-Ayen Iraqi University"}
+  ],
+  "license": "MIT",
+  "keywords": ["breast cancer", "machine learning", "calibration", "decision curve analysis", "data leakage", "reproducibility"],
+  "related_identifiers": [{"identifier": "10.24432/C5DW2B", "relation": "isDerivedFrom", "scheme": "doi"}]
+}
